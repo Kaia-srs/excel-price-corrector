@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+
+# Excel temp files
+~$*.xlsx
